@@ -1,0 +1,13 @@
+{
+  "name": "shareenergy-government-billing",
+  "version": "1.0.0",
+  "description": "Electricity billing and administrative automation prototype for Homingo",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js",
+    "dev": "node --watch server.js"
+  },
+  "dependencies": {
+    "express": "^4.21.2"
+  }
+}
